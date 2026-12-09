@@ -1,25 +1,22 @@
-# CRM and Billing Automation Migration (Zoho Suite)
+# CRM and billing automation in Zoho
 
-## 🧩 Context
-The client was migrating from a legacy CRM to Zoho CRM and needed a unified process to prevent missed billings, double charges, and untracked client engagements.  
-Before the migration, billing and client management were handled manually across multiple tools, creating visibility issues.
+A client was moving from a legacy CRM to Zoho CRM. Billing and client management had been handled by hand across several tools, which led to missed billings, double charges and engagements nobody was tracking.
 
-## 🎯 Objective
-Design a CRM-centric process that automatically triggers engagement letters, tracks their signing, and initiates billing only for valid, active engagements.
+## Goal
 
-## ⚙️ Solution
-- Created structured data fields in Zoho CRM that mirror the client’s SOP checkpoints (e.g., Engagement Letter Sent → Signed → Billable).
-- Automated transitions between CRM modules and linked them to billing systems (Zoho Books / Billing.com).
-- Built validation layers to prevent duplicate or missed billings.
-- Introduced internal offboarding workflow templates for consistent client lifecycle management.
+Engagement letters should go out automatically, their signing should be tracked, and billing should start only for engagements that are active and signed.
 
-## 💡 Impact
-- Reduced manual billing errors by **~80%**.
-- Improved transparency across engagement, billing, and finance teams.
-- Created a replicable CRM framework for future automation across departments.
+## What I built
 
-## 🧰 Tools Used
-Zoho CRM, Zoho Books, Workflow Rules, Webhooks, Custom Functions, API Integrations
+- CRM fields that mirror the client's SOP checkpoints, such as engagement letter sent, signed, and billable. Billing triggers are tied to these checkpoints, so an invoice only goes out once an engagement has actually reached that step.
+- Automated handoffs between CRM modules, linked to the billing systems (Zoho Books and Bill.com)
+- Validation rules that block duplicate or missed billings
+- Offboarding workflow templates so clients leave through the same process every time
 
-## 🧠 Takeaway
-Building process logic directly within the CRM ensures that automation aligns with real operational checkpoints, not just technical triggers.
+## Result
+
+Billing starts from the engagement status in the CRM instead of someone remembering to invoice, and the validation rules catch duplicate or missed billings before they go out. The engagement, billing and finance teams can all see where each client stands. The CRM structure was built so the same approach could be reused when automating other departments.
+
+## Tools
+
+Zoho CRM, Zoho Books, workflow rules, webhooks, custom functions, API integrations

@@ -1,25 +1,22 @@
-# Employee Engagement Tracking ERP
+# Employee engagement tracking
 
-## 🧩 Context
-The client needed better visibility into employee engagement levels to prevent attrition and identify potential management issues.  
-Previously, data was tracked manually across spreadsheets, causing delays and inconsistencies.
+A client wanted earlier warning of disengagement so they could prevent attrition and spot management problems. Engagement was tracked by hand across spreadsheets, so the picture was always late and inconsistent.
 
-## 🎯 Objective
-Build a centralized ERP system to track engagement scores, automate weekly check-ins, and flag potential disengagement early.
+## Goal
 
-## ⚙️ Solution
-- Designed a low-code ERP that generates automated checklists and scorecards for team leaders.
-- Built a rules engine that flags team members in red based on inactivity, feedback trends, or KPI dips.
-- Integrated dashboard reporting for HR and management oversight.
-- Consolidated multiple spreadsheets into a single, interactive system.
+One system to track engagement scores, run weekly check-ins automatically, and flag people who might be disengaging.
 
-## 💡 Impact
-- Improved engagement visibility and manager accountability.
-- Reduced manual reporting time by **60%**.
-- Enabled early interventions before employee turnover.
+## What I built
 
-## 🧰 Tools Used
-Low-code ERP Platform (Knack / Airtable), Automation Scripts, Zapier, Google Workspace Integrations
+- A low-code system that generates checklists and scorecards for team leaders each week
+- Rules that flag a team member in red on inactivity, a downward feedback trend or a drop in KPIs
+- Dashboards for HR and management
+- A single system in place of the separate spreadsheets
 
-## 🧠 Takeaway
-Automation is most powerful when it supports human decision-making — visibility drives retention and accountability.
+## Result
+
+Team leaders no longer compile the weekly reporting by hand. Managers can see engagement across their teams and are accountable for following up, which lets the client step in before people leave.
+
+## Tools
+
+Knack and Airtable, automation scripts, Zapier, Google Workspace integrations

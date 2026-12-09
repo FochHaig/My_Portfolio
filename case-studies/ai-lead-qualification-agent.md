@@ -1,24 +1,24 @@
-# AI Lead Qualification Agent
+# AI lead qualification agent
 
-## 🧩 Context
-A client handling high inbound lead volumes needed a way to qualify leads automatically based on debt information and other criteria before routing them to sales.
+A client with a high volume of inbound leads needed them qualified on debt information and other criteria before they reached sales.
 
-## 🎯 Objective
-Develop an AI-driven qualification system that evaluates leads, classifies them by debt thresholds, and determines next-step actions without human intervention.
+## Goal
 
-## ⚙️ Solution
-- Built an OpenAI-powered conversational agent that asks relevant screening questions.
-- Configured logic to classify leads (e.g., debts > $300k, presence of liens, etc.).
-- Automated lead routing and CRM tagging based on AI responses.
-- Integrated the system with the client’s CRM via Zapier for seamless data flow.
+Evaluate each lead, classify it against the client's debt thresholds, and decide the next step without a person screening it first.
 
-## 💡 Impact
-- Reduced manual lead screening by **90%**.
-- Increased response speed and qualification consistency.
-- Allowed sales teams to focus only on high-potential leads.
+## What I built
 
-## 🧰 Tools Used
-OpenAI API, Zapier, Google Sheets / CRM Integration, Python (data handling)
+- An agent on the OpenAI API that asks each lead the screening questions
+- Fixed classification rules applied to the answers, such as debts over $300k or the presence of liens
+- Automatic routing and CRM tagging based on the result
+- A Zapier connection to the client's CRM to move the data across
 
-## 🧠 Takeaway
-AI can complement — not replace — structured business rules. When aligned with workflow logic, it enables smarter client management at scale.
+The agent handles the conversation, and the business rules decide how a lead is classified.
+
+## Result
+
+Leads are screened and routed without someone reading each one first. They get a response faster, every lead is judged against the same rules, and sales spends its time on the leads worth pursuing.
+
+## Tools
+
+OpenAI API, Zapier, Google Sheets and CRM integration, Python
